@@ -1,0 +1,190 @@
+<header id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <h1>Explore o <span>Universo</span></h1>
+        <p>Do Big Bang às missões da SpaceX e da NASA. Uma jornada pelo cosmos.</p>
+        <div class="hero-buttons">
+            <a href="#universo" class="btn btn-primary">Começar a Explorar</a>
+            <a href="#spacex" class="btn btn-outline">Ver SpaceX</a>
+        </div>
+    </div>
+</header><section id="universo" class="section">
+    <div class="container">
+        <h2 class="section-title">O Universo</h2>
+        <p class="section-subtitle">13,8 bilhões de anos de história cósmica</p>
+        
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600&q=80" alt="Espaço profundo" class="card-img">
+                <h3>Big Bang</h3>
+                <p>A origem de tudo. Há cerca de 13,8 bilhões de anos, o universo começou a se expandir a partir de um estado extremamente denso e quente.</p>
+            </div>
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Hubble_deep_field.jpg/800px-Hubble_deep_field.jpg" alt="Hubble Deep Field" class="card-img">
+                <h3>Galáxias</h3>
+                <p>Existem centenas de bilhões de galáxias no universo observável. A nossa é a Via Láctea.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=80" alt="Buraco negro artístico" class="card-img">
+                <h3>Buracos Negros</h3>
+                <p>Regiões do espaço onde a gravidade é tão intensa que nada, nem mesmo a luz, consegue escapar.</p>
+            </div>
+        </div>
+    </div>
+</section><section id="spacex" class="section section-dark">
+    <div class="container">
+        <h2 class="section-title">SpaceX</h2>
+        <p class="section-subtitle">Reutilização, Marte e o futuro da exploração espacial</p>
+        
+        <div class="grid-2">
+            <div class="content-block">
+                <img src="https://images.unsplash.com/photo-1517976480714-f321488fc01f?w=700&q=80" alt="Foguete SpaceX" class="section-img">
+                <h3>Starship</h3>
+                <p>O foguete mais poderoso já construído. Projetado para levar humanos a Marte e além.</p>
+                <ul>
+                    <li>Capacidade de carga massiva</li>
+                    <li>Totalmente reutilizável</li>
+                    <li>Objetivo: colonização de Marte</li>
+                </ul>
+            </div>
+            <div class="content-block">
+                <img src="https://images.unsplash.com/photo-1541185934-938391a162c5?w=700&q=80" alt="Falcon 9" class="section-img">
+                <h3>Falcon 9 & Falcon Heavy</h3>
+                <p>Os foguetes que revolucionaram a indústria espacial com o conceito de reutilização.</p>
+                <ul>
+                    <li>Mais de 300 lançamentos</li>
+                    <li>Boosters recuperados</li>
+                    <li>Missões comerciais e governamentais</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section><section id="nasa" class="section">
+    <div class="container">
+        <h2 class="section-title">NASA</h2>
+        <p class="section-subtitle">Décadas de descobertas e exploração</p>
+        
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1614728263952-84ea256f769b?w=600&q=80" alt="Artemis" class="card-img">
+                <h3>Artemis</h3>
+                <p>Programa que levará humanos de volta à Lua e preparará o caminho para Marte.</p>
+            </div>
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Hubble_deep_field.jpg/800px-Hubble_deep_field.jpg" alt="James Webb / Hubble" class="card-img">
+                <h3>James Webb</h3>
+                <p>O telescópio espacial mais poderoso já construído, revelando o universo primitivo.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?w=600&q=80" alt="Mars Rover" class="card-img">
+                <h3>Mars Rovers</h3>
+                <p>Curiosity, Perseverance e outros robôs que exploram a superfície de Marte.</p>
+            </div>
+        </div>
+    </div>
+</section><section id="galeria" class="section">
+    <div class="container">
+        <h2 class="section-title">Galeria</h2>
+        <p class="section-subtitle">Imagens do cosmos • NASA • Hubble • James Webb • SpaceX</p>
+        
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&q=80" alt="Nebulosa">
+                <div class="gallery-caption">Nebulosa</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Hubble_deep_field.jpg/800px-Hubble_deep_field.jpg" alt="Hubble Deep Field">
+                <div class="gallery-caption">Hubble Deep Field</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80" alt="Via Láctea">
+                <div class="gallery-caption">Via Láctea</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517976480714-f321488fc01f?w=800&q=80" alt="Lançamento SpaceX">
+                <div class="gallery-caption">SpaceX Launch</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1541185934-938391a162c5?w=800&q=80" alt="Foguete">
+                <div class="gallery-caption">Falcon 9</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1614728263952-84ea256f769b?w=800&q=80" alt="Lua">
+                <div class="gallery-caption">Lua • Artemis</div>
+            </div>
+        </div>
+    </div>
+</section>/* Imagens dos cards */
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+}
+
+/* Imagens das seções SpaceX / NASA */
+.section-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--border);
+}
+
+/* Hero com imagem de fundo */
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1600&q=80') center/cover no-repeat;
+    opacity: 0.35;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Galeria */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.2rem;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    aspect-ratio: 16/10;
+    border: 1px solid var(--border);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 0.8rem 1rem;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    font-size: 0.9rem;
+    font-weight: 500;
+}
